@@ -4,7 +4,7 @@ public class Livre {
     private String titre;
     private String auteur;
     private String isbn;
-
+    private Livre livre;
     public String getTitre() {
         return titre;
     }
@@ -24,7 +24,6 @@ public class Livre {
     public String getIsbn() {
         return isbn;
     }
-
     public void setIsbn(String isbn) {
         this.isbn = isbn;
     }
